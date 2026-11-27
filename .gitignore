@@ -1,0 +1,34 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases and runtime data
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/uploads/
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Imported student data (keep only an anonymized example)
+data/*.csv
+!data/sample_students.csv
+data/*.xlsx
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
